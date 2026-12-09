@@ -27,16 +27,7 @@ SENG365_MYSQL_USER={your usercode}
 SENG365_MYSQL_PASSWORD={your password}
 SENG365_MYSQL_DATABASE={a database starting with your usercode then an underscore}
 ```
- 
-For example:
- 
-```
-SENG365_MYSQL_HOST=db2.csse.canterbury.ac.nz
-SENG365_MYSQL_USER=abc123
-SENG365_MYSQL_PASSWORD=password
-SENG365_MYSQL_DATABASE=abc123_s365
-```
- 
+
 ### 2. Frontend
  
 1. `cd frontend`
