@@ -1,0 +1,7 @@
+export enum Reaction {
+    REACTION_1 = 'REACTION_1',
+    REACTION_2 = 'REACTION_2',
+    REACTION_3 = 'REACTION_3',
+    REACTION_4 = 'REACTION_4',
+    REACTION_5 = 'REACTION_5 '
+}
